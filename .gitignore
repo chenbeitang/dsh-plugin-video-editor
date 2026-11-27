@@ -1,0 +1,15 @@
+# test helpers installed on demand (mp4box, react, ffmpeg-static, ...)
+test/tools
+test/tools/
+test/tools/**
+
+# downloaded test media (third-party samples)
+test/fixtures
+test/fixtures/
+test/fixtures/**
+
+# dependencies / editor noise
+node_modules/
+*.log
+.DS_Store
+Thumbs.db

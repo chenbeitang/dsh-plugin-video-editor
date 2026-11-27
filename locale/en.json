@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Quick cut",
+    "description": "Adds a scissors icon labelled \"Quick cut\" to the sidebar's global panel row (next to Markdown notes). Clicking it opens the MP4 workbench as a main panel: import one MP4, drag the in/out handles on the timeline, add segments, then export a single segment, all of them, or merge several segments into one MP4 in list order. Cuts are lossless: the original audio and video samples are copied instead of re-encoded, so a single segment starts at the nearest keyframe while playback begins at the chosen in point, and merged exports keep every exact cut with edit lists. One file at a time, and fragmented MP4 files are not supported.",
+    "detail": "docs/DETAIL.md"
+  }
+}

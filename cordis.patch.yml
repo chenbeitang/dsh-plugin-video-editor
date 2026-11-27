@@ -1,0 +1,3 @@
+- insert:
+    - id: mp4-workbench
+      name: '@local/mp4-workbench'
